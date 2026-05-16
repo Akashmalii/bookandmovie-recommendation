@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+faiss_books/
+faiss_movies/
+.streamlit/

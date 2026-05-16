@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langgraph
+langchain-core
+google-generativeai
+sentence-transformers
+faiss-cpu
+streamlit
+beautifulsoup4
+requests
+python-dotenv

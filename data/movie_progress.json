@@ -1,0 +1,5 @@
+{
+  "phase": "endpoint",
+  "endpoint": "movie/now_playing",
+  "page": 20
+}
